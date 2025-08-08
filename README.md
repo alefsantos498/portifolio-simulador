@@ -239,11 +239,17 @@ Este projeto é de uso livre para fins educacionais e de pesquisa.
 ## 🎬 Demonstração
 
 ### 📺 Vídeo Completo
-[![Portfolio Simulator Demo](https://img.shields.io/badge/▶️_Assistir_Demo-YouTube-red?style=for-the-badge&logo=youtube)](https://youtu.be/SEU_VIDEO_ID)
+[![Portfolio Simulator Demo](https://img.shields.io/badge/▶️_Assistir_Demo-YouTube-red?style=for-the-badge&logo=youtube)](https://youtu.be/nMeP8HGJF3I)
 
 [![Demonstração do Portfolio Simulator](https://img.youtube.com/vi/nMeP8HGJF3I/maxresdefault.jpg)](https://youtu.be/nMeP8HGJF3I)
 
 ### 🖼️ Interface Principal
 ![Interface do Simulador](screenshots/tela.png)
 
----
+### 📺 Funcionalidades
+- ✅ Simulação Monte Carlo em tempo real
+- ✅ Interface gráfica avançada
+- ✅ Análise de risco detalhada
+- ✅ Relatórios profissionais
+### 🎥 Demonstração em Vídeo
+[![Demo](https://img.shields.io/badge/▶️_Ver_Demo-YouTube-red?style=for-the-badge)](https://youtu.be/nMeP8HGJF3I)
